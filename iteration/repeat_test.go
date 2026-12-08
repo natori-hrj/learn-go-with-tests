@@ -23,5 +23,5 @@ func BenchmarkRepeat(b *testing.B) {
 func ExampleRepeat() {
 	repeated := Repeat("a", 5)
 	fmt.Println(repeated)
-	// output: aaaaa
+	// Output: aaaaa
 }
