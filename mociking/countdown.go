@@ -84,6 +84,6 @@ func countDownFrom(from int) iter.Seq[int] {
 }
 
 func main() {
-	sleeper := &ConfiguerableSleeper{1 * time.Second, time.Sleep}
+	sleeper := &ConfigurableSleeper{1 * time.Second, time.Sleep}
 	Countdown(os.Stdout, sleeper)
 }
